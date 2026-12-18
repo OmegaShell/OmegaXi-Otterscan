@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** Ethereum explorer reference — Otterscan. This repository preserves upstream documentation and is maintained for evaluation in [OmegaXi](https://github.com/OmegaShell/OmegaXi). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 # Otterscan
 
 An open-source, fast, local, laptop-friendly Ethereum block explorer.
